@@ -97,9 +97,9 @@
     },
 
     errors: {
-        login: ["Incorrect email or password. Try again."],
-        productForm: ["Name/description/price cannot be blank."],
-        reviewForm: ["Review cannot be blank. Rating is required."]
+        login: ["Incorrect email or password."],
+        signupForm: ["User cannot be blank/ Password cannot be blank"],
+        serverForm: ["Name cannot be blank", "Name must be unique"]
     },
 
     session: { currentUserId: 1 }
