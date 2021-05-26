@@ -5,17 +5,20 @@
             1: {
                 id: 1,
                 email: "nateluu@gmail.com",
-                username: "supernate28"
+                username: "supernate28",
+                server_id: [1,2,4]
             },
             33: {
                 id: 33,
                 email: "david@gmail.com",
-                username: "dalc2391"
+                username: "dalc2391",
+                server_id: [1]
             },
             42: {
                 id: 42,
                 email: "awovon29@gmail.com",
-                username: "delux924"
+                username: "delux924",
+                server_id: [3,4]
             }
         },
 
