@@ -52,7 +52,7 @@
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `type`       | string    | not null                       |
-| `author_id`  | integer   | not null, indexed, foreign key |
+| `reactor_id`  | integer   | not null, indexed, foreign key |
 | `message_id` | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
