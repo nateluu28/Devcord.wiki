@@ -52,10 +52,10 @@
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `type`       | string    | not null                       |
-| `reactor_id`  | integer   | not null, indexed, foreign key |
+| `reactor_id` | integer   | not null, indexed, foreign key |
 | `message_id` | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
-* `author_id` references `users`
+* `reactor_id` references `users`
 * `message_id` references `messages`
-* index on [`author_id`, `message_id`]
+* index on [`reactor_id`, `message_id`]
