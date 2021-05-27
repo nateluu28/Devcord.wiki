@@ -20,14 +20,14 @@ Devcord, an application that allows other developers to connect through messagin
 * Allowed to post text or images onto that server.
 * Can create new servers.
 
-## 5. Text channels (1 day)
+## 5. Text channels (1.5 day)
 * Users can go through all the text channels in a server.
 
 ## 6. Profile (1 day)
 * Users are allowed to customize profile picture and edit information.
 * Users can view friends list.
 
-## 7. Reactions (BONUS)
+## 7. Reactions (2 days)
 * User can react to any posts.
 * User can reply to a specific post.
 
