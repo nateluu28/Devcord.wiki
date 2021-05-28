@@ -14,7 +14,7 @@
       * `/ServerItem`
    * `/MemberIndexNav`
 
-* `/servers/:server_id/user/:user_id/directMessage`
+* `/servers/:serverId/user/:userId/directMessage`
   * `DirectMessageIndex`
   * `DirectMessageItem`
      * `DirectMessageForm`
