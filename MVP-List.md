@@ -8,20 +8,20 @@ Devcord, an application that allows other developers to connect through messagin
 ## 2. New account creation, login, and guest/demo login (1 day)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in
 
-## 3. Messaging (1.5 days)
-* Users can message each other 
-* Search through potential friends and users on the database to message.
-* Can view messages on the sidebar.
-
-## 4. Devcord Servers (2 day)
+## 3. Devcord Servers (2 day)
 * Users can click through all the servers they are in.
 * Allowed to post text or images onto that server.
 * Can create new servers.
 
-## 5. Text channels (1.5 day)
+## 4. Text channels (1.5 day)
 * Users can go through all the text channels in a server.
+
+## 5. Messaging (1.5 days)
+* Users can message each other 
+* Search through potential friends and users on the database to message.
+* Can view messages on the sidebar.
 
 ## 6. Profile (1 day)
 * Users are allowed to customize profile picture and edit information.
