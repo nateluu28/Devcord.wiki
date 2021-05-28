@@ -11,11 +11,13 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-| `server_id`       | integer   | indexed, unique           |
 * index on `username`, unique: true
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 * index on `server_id`, unique: true
+* user `has many` servers (as owner)
+* user `has many` channels through servers (as owner)
+* user `has many` messages, dependent: :destroy
 
 ## messages 
 | column name  | data type | details                        |
@@ -61,3 +63,12 @@
 * `reactor_id` references `users`
 * `message_id` references `messages`
 * index on [`reactor_id`, `message_id`]
+
+## memberships 
+| column name  | data type | details                           |
+|--------------|-----------|-----------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `user_id`       | integer    | not null                      |
+| `server_id `    | integer   | not null, indexed, foreign key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
