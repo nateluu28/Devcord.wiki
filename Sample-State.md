@@ -91,6 +91,23 @@
             message_id: 5,
           },
         },
+    membership: {
+      1: {
+        id: 1,
+        userId: 1,
+        serverId: 2,
+     },
+      2: {
+        id: 2,
+        userId: 2,
+        serverId: 5,
+     },
+      3: {
+        id: 3,
+        userId: 4,
+        serverId: 2,
+     },
+    }
         
     ui: {
         loading: true/false
