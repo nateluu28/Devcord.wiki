@@ -1,5 +1,8 @@
 Welcome to the Devcord wiki!
 
+* [Live App](https://devcord-js.herokuapp.com/)
+
+
 * [MVP List](https://github.com/nateluu28/Devcord/wiki/MVP-List)
 
 * [Schema](https://github.com/nateluu28/Devcord/wiki/Schema)
