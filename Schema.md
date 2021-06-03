@@ -19,7 +19,7 @@
 * user `has many` channels through servers (as owner)
 * user `has many` messages, dependent: :destroy
 
-## messages 
+## channelMessages 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
@@ -31,6 +31,18 @@
 * `author_id` references `users`
 * `channel_id` references `channels`
 * index on [`author_id`, `channel_id`]
+
+## directMessages 
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `body`       | string    | not null                       |
+| `author_id`  | integer   | not null, indexed, foreign key |
+| `receiver_id` | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* `author_id`, `receiver_id` references `users`
+* index on [`author_id`, `receiver_id`]
 
 ## channels
 | column name | data type | details                        |
